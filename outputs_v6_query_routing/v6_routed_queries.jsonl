@@ -1,0 +1,2213 @@
+{
+  "id": "test_000",
+  "question": "国电电力2025年上半年扣非归母净利润表现如何？",
+  "standalone_query": "国电电力2025年上半年扣非归母净利润表现如何？",
+  "keyword_query": "国电电力 2025 上半年 扣非归母净利润 表现",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 187,
+    "total_tokens": 230,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 187
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "keyword",
+  "selected_query": "国电电力 2025 上半年 扣非归母净利润 表现",
+  "route_reason": "直接事实、数字或指标查询",
+  "semantic_markers": [],
+  "keyword_markers": [
+    "利润",
+    "净利润"
+  ],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_001",
+  "question": "润本股份2025年上半年在线下渠道方面有哪些进展？",
+  "standalone_query": "润本股份2025年上半年在线下渠道方面有哪些进展？",
+  "keyword_query": "润本股份 2025 上半年 线下渠道 进展",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 186,
+    "total_tokens": 225,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "润本股份2025年上半年在线下渠道方面有哪些进展？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_002",
+  "question": "中金公司2025年上半年手续费及佣金收入增长了多少？",
+  "standalone_query": "中金公司2025年上半年手续费及佣金收入增长了多少？",
+  "keyword_query": "中金公司 2025年上半年 手续费及佣金收入 增长",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 186,
+    "total_tokens": 226,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "keyword",
+  "selected_query": "中金公司 2025年上半年 手续费及佣金收入 增长",
+  "route_reason": "直接事实、数字或指标查询",
+  "semantic_markers": [],
+  "keyword_markers": [
+    "多少",
+    "收入"
+  ],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_003",
+  "question": "同仁堂的中药材价格压力近期有什么变化？",
+  "standalone_query": "同仁堂的中药材价格压力近期有什么变化？",
+  "keyword_query": "同仁堂 中药材 价格压力 近期 变化",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 183,
+    "total_tokens": 217,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 55
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "同仁堂的中药材价格压力近期有什么变化？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_004",
+  "question": "为什么报告认为Agent会成为人工智能应用的重要方向？",
+  "standalone_query": "为什么报告认为Agent会成为人工智能应用的重要方向？",
+  "keyword_query": "报告 Agent 人工智能 应用 重要方向 为什么",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "Agent",
+      "人工智能"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 183,
+    "total_tokens": 217,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 55
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "为什么报告认为Agent会成为人工智能应用的重要方向？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "人工智能",
+    "Agent"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_005",
+  "question": "中金公司2025年上半年收入及其他收益总额和归母净利润分别是多少？",
+  "standalone_query": "中金公司2025年上半年收入及其他收益总额和归母净利润分别是多少？",
+  "keyword_query": "中金公司 2025 上半年 收入 其他收益 总额 归母净利润",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 190,
+    "total_tokens": 239,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 62
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司2025年上半年收入及其他收益总额和归母净利润分别是多少？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别"
+  ],
+  "keyword_markers": [
+    "多少",
+    "是多少",
+    "收入",
+    "利润",
+    "净利润"
+  ],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_006",
+  "question": "国电电力未来三年的现金分红规划是什么？",
+  "standalone_query": "国电电力未来三年的现金分红规划是什么？",
+  "keyword_query": "国电电力 未来三年 现金分红 规划",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 183,
+    "total_tokens": 217,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 55
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "国电电力未来三年的现金分红规划是什么？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_007",
+  "question": "润本股份2025年上半年在产品端做了哪些调整？",
+  "standalone_query": "润本股份2025年上半年在产品端做了哪些调整？",
+  "keyword_query": "润本股份 2025年上半年 产品端 调整",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 185,
+    "total_tokens": 222,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 57
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "润本股份2025年上半年在产品端做了哪些调整？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_008",
+  "question": "同仁堂的大品种战略体现在哪些方面？",
+  "standalone_query": "同仁堂的大品种战略体现在哪些方面？",
+  "keyword_query": "同仁堂 大品种战略 体现 方面",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 182,
+    "total_tokens": 214,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 54
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "同仁堂的大品种战略体现在哪些方面？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_009",
+  "question": "美国AI企业为什么开始从GPU转向ASIC芯片？",
+  "standalone_query": "美国AI企业为什么开始从GPU转向ASIC芯片？",
+  "keyword_query": "美国 AI企业 GPU ASIC芯片 转向 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "AI",
+      "GPU",
+      "ASIC"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 185,
+    "total_tokens": 221,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 57
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "美国AI企业为什么开始从GPU转向ASIC芯片？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_010",
+  "question": "中金公司2025年上半年业绩改善，是如何从市场环境传导到业务收入的？",
+  "standalone_query": "中金公司2025年上半年业绩改善，是如何从市场环境传导到业务收入的？",
+  "keyword_query": "中金公司 2025 上半年 业绩改善 市场环境 传导 业务收入",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how",
+      "transmission"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 191,
+    "total_tokens": 241,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 63
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司2025年上半年业绩改善，是如何从市场环境传导到业务收入的？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "传导"
+  ],
+  "keyword_markers": [
+    "收入"
+  ],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_011",
+  "question": "中金公司的流动性和风险控制指标整体是改善还是恶化？",
+  "standalone_query": "中金公司的流动性和风险控制指标整体是改善还是恶化？",
+  "keyword_query": "中金公司 流动性 风险控制 指标 改善 恶化",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 187,
+    "total_tokens": 228,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 59
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "中金公司的流动性和风险控制指标整体是改善还是恶化？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_012",
+  "question": "中金公司母公司净资本变化对风险控制意味着什么？",
+  "standalone_query": "中金公司母公司净资本变化对风险控制意味着什么？",
+  "keyword_query": "中金公司 母公司 净资本 变化 风险控制 意味着",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 186,
+    "total_tokens": 227,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "中金公司母公司净资本变化对风险控制意味着什么？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_013",
+  "question": "中金公司投行业务收入增长可能受哪些业务活动带动？",
+  "standalone_query": "中金公司投行业务收入增长可能受哪些业务活动带动？",
+  "keyword_query": "中金公司 投行业务 收入增长 带动 业务活动",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 188,
+    "total_tokens": 231,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 60
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "keyword",
+  "selected_query": "中金公司 投行业务 收入增长 带动 业务活动",
+  "route_reason": "直接事实、数字或指标查询",
+  "semantic_markers": [],
+  "keyword_markers": [
+    "收入"
+  ],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_014",
+  "question": "中金公司报告如何描述2025年上半年的宏观经济环境？",
+  "standalone_query": "中金公司报告如何描述2025年上半年的宏观经济环境？",
+  "keyword_query": "中金公司 报告 2025年上半年 宏观经济环境 描述",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 187,
+    "total_tokens": 228,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 59
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "中金公司报告如何描述2025年上半年的宏观经济环境？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_015",
+  "question": "中金公司2025年上半年证券行业景气度改善主要体现在哪些市场指标上？",
+  "standalone_query": "中金公司2025年上半年证券行业景气度改善主要体现在哪些市场指标上？",
+  "keyword_query": "中金公司 2025年上半年 证券行业 景气度改善 市场指标",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 190,
+    "total_tokens": 237,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 62
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "中金公司2025年上半年证券行业景气度改善主要体现在哪些市场指标上？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_016",
+  "question": "同仁堂的核心竞争力为什么不仅是品牌？",
+  "standalone_query": "同仁堂的核心竞争力为什么不仅是品牌？",
+  "keyword_query": "同仁堂 核心竞争力 为什么 品牌",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 181,
+    "total_tokens": 210,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 53
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "同仁堂的核心竞争力为什么不仅是品牌？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么",
+    "核心竞争力"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_017",
+  "question": "同仁堂研报对2024年至2026年的收入和净利润作了怎样的预测？",
+  "standalone_query": "同仁堂研报对2024年至2026年的收入和净利润作了怎样的预测？",
+  "keyword_query": "同仁堂 研报 2024 2026 收入 净利润 预测",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2024年",
+      "2026年",
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 190,
+    "total_tokens": 237,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 62
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "keyword",
+  "selected_query": "同仁堂 研报 2024 2026 收入 净利润 预测",
+  "route_reason": "直接事实、数字或指标查询",
+  "semantic_markers": [],
+  "keyword_markers": [
+    "收入",
+    "利润",
+    "净利润"
+  ],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_018",
+  "question": "同仁堂不同治疗领域的增长假设有什么差异？",
+  "standalone_query": "同仁堂不同治疗领域的增长假设有什么差异？",
+  "keyword_query": "同仁堂 治疗领域 增长假设 差异",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "compare"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 183,
+    "total_tokens": 216,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 55
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "同仁堂不同治疗领域的增长假设有什么差异？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "差异"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_019",
+  "question": "同仁堂安宫牛黄丸的定价能力体现在哪些事实中？",
+  "standalone_query": "同仁堂安宫牛黄丸的定价能力体现在哪些事实中？",
+  "keyword_query": "同仁堂 安宫牛黄丸 定价能力 事实",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 188,
+    "total_tokens": 229,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 60
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "同仁堂安宫牛黄丸的定价能力体现在哪些事实中？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_020",
+  "question": "同仁堂研报列出的主要投资风险有哪些？",
+  "standalone_query": "同仁堂研报列出的主要投资风险有哪些？",
+  "keyword_query": "同仁堂 研报 投资风险",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 184,
+    "total_tokens": 216,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 56
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "同仁堂研报列出的主要投资风险有哪些？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_021",
+  "question": "国电电力为什么营业收入下降？",
+  "standalone_query": "国电电力为什么营业收入下降？",
+  "keyword_query": "国电电力 营业收入 下降 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 180,
+    "total_tokens": 209,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 52
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "国电电力为什么营业收入下降？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [
+    "收入"
+  ],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_022",
+  "question": "国电电力未来装机增长的基础是什么？",
+  "standalone_query": "国电电力未来装机增长的基础是什么？",
+  "keyword_query": "国电电力 未来 装机增长 基础",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 182,
+    "total_tokens": 214,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 54
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "国电电力未来装机增长的基础是什么？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_023",
+  "question": "国电电力2025年上半年各电源板块的归母净利润表现如何？",
+  "standalone_query": "国电电力2025年上半年各电源板块的归母净利润表现如何？",
+  "keyword_query": "国电电力 2025年上半年 电源板块 归母净利润 表现",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 189,
+    "total_tokens": 234,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 61
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "keyword",
+  "selected_query": "国电电力 2025年上半年 电源板块 归母净利润 表现",
+  "route_reason": "直接事实、数字或指标查询",
+  "semantic_markers": [],
+  "keyword_markers": [
+    "利润",
+    "净利润"
+  ],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_024",
+  "question": "国电电力的盈利预测为什么被下调？",
+  "standalone_query": "国电电力的盈利预测为什么被下调？",
+  "keyword_query": "国电电力 盈利预测 下调 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 183,
+    "total_tokens": 216,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 55
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "国电电力的盈利预测为什么被下调？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_025",
+  "question": "润本股份毛利率提升但净利率下降，说明了什么？",
+  "standalone_query": "润本股份毛利率提升但净利率下降，说明了什么？",
+  "keyword_query": "润本股份 毛利率 提升 净利率 下降 说明",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 186,
+    "total_tokens": 226,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "润本股份毛利率提升但净利率下降，说明了什么？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "说明了什么"
+  ],
+  "keyword_markers": [
+    "毛利率",
+    "净利率"
+  ],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_026",
+  "question": "润本股份2025年至2027年的盈利预测和估值大致如何？",
+  "standalone_query": "润本股份2025年至2027年的盈利预测和估值大致如何？",
+  "keyword_query": "润本股份 2025 2026 2027 盈利预测 估值",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年",
+      "2027年",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 189,
+    "total_tokens": 235,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 61
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "润本股份2025年至2027年的盈利预测和估值大致如何？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_027",
+  "question": "润本股份为什么要从婴童护理拓展到青少年产品？",
+  "standalone_query": "润本股份为什么要从婴童护理拓展到青少年产品？",
+  "keyword_query": "润本股份 婴童护理 拓展 青少年产品 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 186,
+    "total_tokens": 226,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "润本股份为什么要从婴童护理拓展到青少年产品？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_028",
+  "question": "中国AI产业与美国相比，优势和短板分别是什么？",
+  "standalone_query": "中国AI产业与美国相比，优势和短板分别是什么？",
+  "keyword_query": "中国 AI产业 美国 优势 短板 比较",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate",
+      "compare"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "AI"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 184,
+    "total_tokens": 219,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 56
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中国AI产业与美国相比，优势和短板分别是什么？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别",
+    "相比"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_029",
+  "question": "DeepSeek相关应用的发展为什么不能只看其浏览器端流量？",
+  "standalone_query": "DeepSeek相关应用的发展为什么不能只看其浏览器端流量？",
+  "keyword_query": "DeepSeek 应用 发展 浏览器端流量 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "DeepSeek"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 187,
+    "total_tokens": 227,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 59
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "DeepSeek相关应用的发展为什么不能只看其浏览器端流量？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "DeepSeek"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_030",
+  "question": "AI技术赋能传统产业时，报告提到的主要商业化场景有哪些？",
+  "standalone_query": "AI技术赋能传统产业时，报告提到的主要商业化场景有哪些？",
+  "keyword_query": "AI技术 传统产业 商业化场景 报告",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [
+      "AI"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 187,
+    "total_tokens": 224,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 59
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "AI技术赋能传统产业时，报告提到的主要商业化场景有哪些？",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_031",
+  "question": "中金公司2025年上半年利润增速为什么高于收入增速？",
+  "standalone_query": "中金公司2025年上半年利润增速为什么高于收入增速？",
+  "keyword_query": "中金公司 2025 上半年 利润增速 高于 收入增速 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "2025年上半年",
+      "中金公司"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 186,
+    "total_tokens": 230,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 58
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司2025年上半年利润增速为什么高于收入增速？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [
+    "收入",
+    "利润"
+  ],
+  "entity_markers": [
+    "中金公司"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_032",
+  "question": "同仁堂和润本股份的增长逻辑有什么不同？请分别概括核心驱动和主要约束。",
+  "standalone_query": "同仁堂和润本股份的增长逻辑有什么不同？请分别概括核心驱动和主要约束。？",
+  "keyword_query": "同仁堂 润本股份 增长逻辑 不同 核心驱动 主要约束",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate",
+      "compare"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 193,
+    "total_tokens": 243,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 65
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "同仁堂和润本股份的增长逻辑有什么不同？请分别概括核心驱动和主要约束。？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂",
+    "润本股份"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_033",
+  "question": "如果只看归母净利润，国电电力似乎变差了；为什么报告仍维持积极评级？",
+  "standalone_query": "如果只看归母净利润，国电电力似乎变差了；为什么报告仍维持积极评级？",
+  "keyword_query": "归母净利润 国电电力 变差 报告 积极评级 原因",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 193,
+    "total_tokens": 243,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 65
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "如果只看归母净利润，国电电力似乎变差了；为什么报告仍维持积极评级？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [
+    "利润",
+    "净利润"
+  ],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_034",
+  "question": "哪些公司的业绩改善更依赖外部环境，哪些更依赖自身经营动作？请用材料中的例子说明。",
+  "standalone_query": "哪些公司的业绩改善更依赖外部环境，哪些更依赖自身经营动作？请用材料中的例子说明。？",
+  "keyword_query": "公司 业绩改善 依赖 外部环境 自身经营动作 例子",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 196,
+    "total_tokens": 247,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 68
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "original",
+  "selected_query": "哪些公司的业绩改善更依赖外部环境，哪些更依赖自身经营动作？请用材料中的例子说明。",
+  "route_reason": "未命中明确规则，保留原始问题",
+  "semantic_markers": [],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_035",
+  "question": "中美AI产业差异会怎样影响算力芯片和应用商业化两条主线？",
+  "standalone_query": "中美AI产业差异会怎样影响算力芯片和应用商业化两条主线？",
+  "keyword_query": "中美 AI 产业差异 影响 算力芯片 应用商业化 主线",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how",
+      "compare",
+      "impact"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "AI"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 188,
+    "total_tokens": 232,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 60
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中美AI产业差异会怎样影响算力芯片和应用商业化两条主线？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "差异",
+    "影响"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_036",
+  "question": "中金公司和国电电力的盈利变化，分别对哪些价格或市场变量最敏感？",
+  "standalone_query": "中金公司和国电电力的盈利变化，分别对哪些价格或市场变量最敏感？",
+  "keyword_query": "中金公司 国电电力 盈利变化 敏感 价格 市场变量",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "中金公司",
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 193,
+    "total_tokens": 243,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 65
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司和国电电力的盈利变化，分别对哪些价格或市场变量最敏感？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司",
+    "国电电力"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_037",
+  "question": "同仁堂的原料变化如何传导到心脑血管类产品的盈利预测？",
+  "standalone_query": "同仁堂的原料变化如何传导到心脑血管类产品的盈利预测？",
+  "keyword_query": "同仁堂 原料变化 传导 心脑血管 盈利预测",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how",
+      "transmission"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 188,
+    "total_tokens": 229,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 60
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "同仁堂的原料变化如何传导到心脑血管类产品的盈利预测？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "传导"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_038",
+  "question": "润本股份的渠道和产品扩张能否直接转化为利润增长？材料中有哪些支持和制约证据？",
+  "standalone_query": "润本股份的渠道和产品扩张能否直接转化为利润增长？材料中有哪些支持和制约证据？",
+  "keyword_query": "润本股份 渠道 产品扩张 利润增长 支持 制约 证据",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "evidence",
+      "whether"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 194,
+    "total_tokens": 245,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 66
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "润本股份的渠道和产品扩张能否直接转化为利润增长？材料中有哪些支持和制约证据？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "证据",
+    "能否"
+  ],
+  "keyword_markers": [
+    "利润"
+  ],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_039",
+  "question": "如果比较‘增长确定性’和‘业绩弹性’，同仁堂、润本股份、国电电力各有什么特点？",
+  "standalone_query": "如果比较‘增长确定性’和‘业绩弹性’，同仁堂、润本股份、国电电力各有什么特点？",
+  "keyword_query": "增长确定性 业绩弹性 同仁堂 润本股份 国电电力 特点 比较",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "compare"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "增长确定性",
+      "业绩弹性",
+      "国电电力",
+      "同仁堂",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 198,
+    "total_tokens": 256,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 70
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "如果比较‘增长确定性’和‘业绩弹性’，同仁堂、润本股份、国电电力各有什么特点？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "比较"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "国电电力",
+    "同仁堂",
+    "润本股份"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_040",
+  "question": "从AI应用需求数据看，Agent的商业化为什么可能形成正反馈？",
+  "standalone_query": "从AI应用需求数据看，Agent的商业化为什么可能形成正反馈？",
+  "keyword_query": "AI应用需求数据 Agent 商业化 正反馈 为什么",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "AI",
+      "Agent"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 189,
+    "total_tokens": 230,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 61
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "从AI应用需求数据看，Agent的商业化为什么可能形成正反馈？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "Agent"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_041",
+  "question": "中金公司和同仁堂的高毛利或高价值业务，分别依赖什么护城河？",
+  "standalone_query": "中金公司和同仁堂的高毛利或高价值业务，分别依赖什么护城河？",
+  "keyword_query": "中金公司 同仁堂 高毛利 高价值 业务 护城河 分别 依赖",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "中金公司",
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 192,
+    "total_tokens": 246,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 64
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司和同仁堂的高毛利或高价值业务，分别依赖什么护城河？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司",
+    "同仁堂"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_042",
+  "question": "国电电力的新增装机、分板块利润和分红政策共同说明了怎样的投资逻辑？",
+  "standalone_query": "国电电力的新增装机、分板块利润和分红政策共同说明了怎样的投资逻辑？",
+  "keyword_query": "国电电力 新增装机 分板块利润 分红政策 投资逻辑",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 192,
+    "total_tokens": 240,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 64
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "国电电力的新增装机、分板块利润和分红政策共同说明了怎样的投资逻辑？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "投资逻辑"
+  ],
+  "keyword_markers": [
+    "利润"
+  ],
+  "entity_markers": [
+    "国电电力"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_043",
+  "question": "为什么润本股份毛利率变好，研究报告却没有把盈利能力描述成全面改善？",
+  "standalone_query": "为什么润本股份毛利率变好，研究报告却没有把盈利能力描述成全面改善？",
+  "keyword_query": "润本股份 毛利率 变好 研究报告 盈利能力 全面改善",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "cause"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 190,
+    "total_tokens": 235,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 62
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "为什么润本股份毛利率变好，研究报告却没有把盈利能力描述成全面改善？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "为什么"
+  ],
+  "keyword_markers": [
+    "毛利率"
+  ],
+  "entity_markers": [
+    "润本股份"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_044",
+  "question": "将中金公司、国电电力和润本股份放在一起看，‘收入增长’与‘利润质量’应该如何区分？",
+  "standalone_query": "将中金公司、国电电力和润本股份放在一起看，收入增长与利润质量应该如何区分？",
+  "keyword_query": "中金公司 国电电力 润本股份 收入增长 利润质量 区分",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how",
+      "compare"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "收入增长",
+      "利润质量",
+      "中金公司",
+      "国电电力",
+      "润本股份"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 200,
+    "total_tokens": 256,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 72
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "将中金公司、国电电力和润本股份放在一起看，收入增长与利润质量应该如何区分？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "区分"
+  ],
+  "keyword_markers": [
+    "收入",
+    "利润"
+  ],
+  "entity_markers": [
+    "中金公司",
+    "国电电力",
+    "润本股份"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_045",
+  "question": "从同仁堂的投资逻辑看，‘政策壁垒’和‘品牌软实力’分别解决了什么问题？",
+  "standalone_query": "从同仁堂的投资逻辑看，‘政策壁垒’和‘品牌软实力’分别解决了什么问题？",
+  "keyword_query": "同仁堂 投资逻辑 政策壁垒 品牌软实力 分别 解决 问题",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "政策壁垒",
+      "品牌软实力",
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 193,
+    "total_tokens": 244,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 65
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "从同仁堂的投资逻辑看，‘政策壁垒’和‘品牌软实力’分别解决了什么问题？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别",
+    "投资逻辑"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "同仁堂"
+  ],
+  "cross_document": false
+}
+{
+  "id": "test_046",
+  "question": "中金公司和芯片发展报告中的‘市场活跃/需求增长’，分别怎样影响企业或产业的下一步？",
+  "standalone_query": "中金公司和芯片发展报告中的‘市场活跃/需求增长’，分别怎样影响企业或产业的下一步？",
+  "keyword_query": "中金公司 芯片发展报告 市场活跃 需求增长 影响 企业 产业 下一步",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "how",
+      "separate",
+      "impact"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "市场活跃/需求增长",
+      "中金公司",
+      "芯片发展报告"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 195,
+    "total_tokens": 251,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 67
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "中金公司和芯片发展报告中的‘市场活跃/需求增长’，分别怎样影响企业或产业的下一步？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别",
+    "影响"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "中金公司",
+    "芯片发展报告"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_047",
+  "question": "如果要判断一家公司的增长是否可持续，以上五份材料分别提供了哪些可观察指标？",
+  "standalone_query": "如果要判断一家公司的增长是否可持续，以上五份材料分别提供了哪些可观察指标？",
+  "keyword_query": "公司 增长 可持续 五份材料 可观察指标",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate",
+      "whether"
+    ],
+    "missing_relations": [],
+    "required_literals": [],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 192,
+    "total_tokens": 237,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 64
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "如果要判断一家公司的增长是否可持续，以上五份材料分别提供了哪些可观察指标？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别",
+    "是否"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [],
+  "cross_document": false
+}
+{
+  "id": "test_048",
+  "question": "同仁堂和国电电力都存在外部价格因素变化：中药材价格和电价下降对两家公司分别意味着什么？",
+  "standalone_query": "同仁堂和国电电力都存在外部价格因素变化：中药材价格和电价下降对两家公司分别意味着什么？",
+  "keyword_query": "同仁堂 国电电力 中药材价格 电价 下降 影响",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [
+      "separate"
+    ],
+    "missing_relations": [],
+    "required_literals": [
+      "国电电力",
+      "同仁堂"
+    ],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 197,
+    "total_tokens": 249,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 69
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "同仁堂和国电电力都存在外部价格因素变化：中药材价格和电价下降对两家公司分别意味着什么？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "分别"
+  ],
+  "keyword_markers": [],
+  "entity_markers": [
+    "国电电力",
+    "同仁堂"
+  ],
+  "cross_document": true
+}
+{
+  "id": "test_049",
+  "question": "综合五份材料，当前更适合用哪些维度而不是单一利润增速来评价公司或产业？",
+  "standalone_query": "综合五份材料，当前更适合用哪些维度而不是单一利润增速来评价公司或产业？",
+  "keyword_query": "综合 五份材料 维度 单一利润增速 评价 公司 产业",
+  "rewrite_validation": {
+    "valid": true,
+    "errors": [],
+    "required_relations": [],
+    "missing_relations": [],
+    "required_literals": [],
+    "missing_literals": []
+  },
+  "rewrite_usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 193,
+    "total_tokens": 243,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 65
+  },
+  "rewrite_status": "success",
+  "rewrite_error": "",
+  "route": "standalone",
+  "selected_query": "综合五份材料，当前更适合用哪些维度而不是单一利润增速来评价公司或产业？",
+  "route_reason": "保留因果、比较、分别、传导或跨文档关系",
+  "semantic_markers": [
+    "综合"
+  ],
+  "keyword_markers": [
+    "利润"
+  ],
+  "entity_markers": [],
+  "cross_document": true
+}

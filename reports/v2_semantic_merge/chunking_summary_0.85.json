@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "document_name": "中金公司2025年中期报告",
+      "v1_children": 429,
+      "v2_children": 352,
+      "merge_pairs": 77,
+      "candidate_pairs": 286,
+      "median_chars": 696.0,
+      "max_chars": 1302,
+      "median_tokens": 460.0,
+      "max_tokens": 570
+    },
+    {
+      "document_name": "同仁堂研报",
+      "v1_children": 72,
+      "v2_children": 55,
+      "merge_pairs": 17,
+      "candidate_pairs": 49,
+      "median_chars": 748,
+      "max_chars": 1289,
+      "median_tokens": 460,
+      "max_tokens": 570
+    },
+    {
+      "document_name": "国电电力",
+      "v1_children": 30,
+      "v2_children": 24,
+      "merge_pairs": 6,
+      "candidate_pairs": 20,
+      "median_chars": 711.5,
+      "max_chars": 1463,
+      "median_tokens": 460.0,
+      "max_tokens": 570
+    },
+    {
+      "document_name": "润本股份",
+      "v1_children": 22,
+      "v2_children": 16,
+      "merge_pairs": 6,
+      "candidate_pairs": 15,
+      "median_chars": 696.5,
+      "max_chars": 925,
+      "median_tokens": 460.0,
+      "max_tokens": 570
+    },
+    {
+      "document_name": "芯片发展",
+      "v1_children": 45,
+      "v2_children": 33,
+      "merge_pairs": 12,
+      "candidate_pairs": 30,
+      "median_chars": 871,
+      "max_chars": 1290,
+      "median_tokens": 460,
+      "max_tokens": 570
+    }
+  ],
+  "total_parents": 198,
+  "total_v2_children": 480,
+  "total_merge_pairs": 118,
+  "total_candidate_pairs": 400,
+  "reduction_rate": 0.1973,
+  "merged_similarity_min": 0.8507452607154846,
+  "merged_similarity_median": 0.8976963460445404,
+  "merged_similarity_max": 0.9797052145004272,
+  "empty_children": 0,
+  "duplicate_ids": 0,
+  "duplicate_texts": 0,
+  "orphan_parent_ids": 0,
+  "chars_min": 327,
+  "chars_median": 709.0,
+  "chars_max": 1463,
+  "tokens_min": 291,
+  "tokens_median": 460.0,
+  "tokens_max": 570
+}

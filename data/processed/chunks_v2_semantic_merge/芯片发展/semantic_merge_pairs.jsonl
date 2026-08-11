@@ -1,0 +1,120 @@
+{
+  "merged_chunk_id": "芯片发展_parent_0_merged_0",
+  "source_ids": [
+    "芯片发展_parent_0_child_0",
+    "芯片发展_parent_0_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9049524664878845,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_1_merged_0",
+  "source_ids": [
+    "芯片发展_parent_1_child_0",
+    "芯片发展_parent_1_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.870205283164978,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_4_merged_0",
+  "source_ids": [
+    "芯片发展_parent_4_child_0",
+    "芯片发展_parent_4_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9121195077896118,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_5_merged_0",
+  "source_ids": [
+    "芯片发展_parent_5_child_0",
+    "芯片发展_parent_5_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8917369842529297,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_6_merged_0",
+  "source_ids": [
+    "芯片发展_parent_6_child_0",
+    "芯片发展_parent_6_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8970897197723389,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_7_merged_0",
+  "source_ids": [
+    "芯片发展_parent_7_child_0",
+    "芯片发展_parent_7_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8635411858558655,
+  "candidate_tokens": 569
+}
+{
+  "merged_chunk_id": "芯片发展_parent_8_merged_0",
+  "source_ids": [
+    "芯片发展_parent_8_child_0",
+    "芯片发展_parent_8_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8682242035865784,
+  "candidate_tokens": 570
+}
+{
+  "merged_chunk_id": "芯片发展_parent_10_merged_0",
+  "source_ids": [
+    "芯片发展_parent_10_child_0",
+    "芯片发展_parent_10_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9232091903686523,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_11_merged_0",
+  "source_ids": [
+    "芯片发展_parent_11_child_0",
+    "芯片发展_parent_11_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8781235814094543,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_12_merged_0",
+  "source_ids": [
+    "芯片发展_parent_12_child_0",
+    "芯片发展_parent_12_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8629549741744995,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_13_merged_0",
+  "source_ids": [
+    "芯片发展_parent_13_child_0",
+    "芯片发展_parent_13_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8695456981658936,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "芯片发展_parent_14_merged_0",
+  "source_ids": [
+    "芯片发展_parent_14_child_0",
+    "芯片发展_parent_14_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9229203462600708,
+  "candidate_tokens": 571
+}

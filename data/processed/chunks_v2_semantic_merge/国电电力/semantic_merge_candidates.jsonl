@@ -1,0 +1,260 @@
+{
+  "left_chunk_id": "国电电力_parent_0_child_0",
+  "right_chunk_id": "国电电力_parent_0_child_1",
+  "parent_id": "国电电力_parent_0",
+  "document_name": "国电电力",
+  "similarity": 0.7967214584350586,
+  "candidate_tokens": 571,
+  "candidate_chars": 1133,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_0_child_1",
+  "right_chunk_id": "国电电力_parent_0_child_2",
+  "parent_id": "国电电力_parent_0",
+  "document_name": "国电电力",
+  "similarity": 0.7384727001190186,
+  "candidate_tokens": 731,
+  "candidate_chars": 1249,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_1_child_0",
+  "right_chunk_id": "国电电力_parent_1_child_1",
+  "parent_id": "国电电力_parent_1",
+  "document_name": "国电电力",
+  "similarity": 0.8507452607154846,
+  "candidate_tokens": 571,
+  "candidate_chars": 1035,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_1_merged_0",
+  "right_chunk_id": "国电电力_parent_1_child_2",
+  "parent_id": "国电电力_parent_1",
+  "document_name": "国电电力",
+  "similarity": 0.7091357707977295,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1943,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_2_child_0",
+  "right_chunk_id": "国电电力_parent_2_child_1",
+  "parent_id": "国电电力_parent_2",
+  "document_name": "国电电力",
+  "similarity": 0.8897603750228882,
+  "candidate_tokens": 571,
+  "candidate_chars": 1463,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_2_merged_0",
+  "right_chunk_id": "国电电力_parent_2_child_2",
+  "parent_id": "国电电力_parent_2",
+  "document_name": "国电电力",
+  "similarity": 0.9135139584541321,
+  "candidate_tokens": 1002,
+  "candidate_chars": 2504,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_3_child_0",
+  "right_chunk_id": "国电电力_parent_3_child_1",
+  "parent_id": "国电电力_parent_3",
+  "document_name": "国电电力",
+  "similarity": 0.7385913729667664,
+  "candidate_tokens": 570,
+  "candidate_chars": 1002,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_3_child_1",
+  "right_chunk_id": "国电电力_parent_3_child_2",
+  "parent_id": "国电电力_parent_3",
+  "document_name": "国电电力",
+  "similarity": 0.8031463623046875,
+  "candidate_tokens": 731,
+  "candidate_chars": 1156,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_4_child_0",
+  "right_chunk_id": "国电电力_parent_4_child_1",
+  "parent_id": "国电电力_parent_4",
+  "document_name": "国电电力",
+  "similarity": 0.9023256897926331,
+  "candidate_tokens": 571,
+  "candidate_chars": 944,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_4_merged_0",
+  "right_chunk_id": "国电电力_parent_4_child_2",
+  "parent_id": "国电电力_parent_4",
+  "document_name": "国电电力",
+  "similarity": 0.926018476486206,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1669,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_5_child_0",
+  "right_chunk_id": "国电电力_parent_5_child_1",
+  "parent_id": "国电电力_parent_5",
+  "document_name": "国电电力",
+  "similarity": 0.8978636264801025,
+  "candidate_tokens": 571,
+  "candidate_chars": 938,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_5_merged_0",
+  "right_chunk_id": "国电电力_parent_5_child_2",
+  "parent_id": "国电电力_parent_5",
+  "document_name": "国电电力",
+  "similarity": 0.9325979351997375,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1594,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_6_child_0",
+  "right_chunk_id": "国电电力_parent_6_child_1",
+  "parent_id": "国电电力_parent_6",
+  "document_name": "国电电力",
+  "similarity": 0.8492642641067505,
+  "candidate_tokens": 571,
+  "candidate_chars": 906,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_6_child_1",
+  "right_chunk_id": "国电电力_parent_6_child_2",
+  "parent_id": "国电电力_parent_6",
+  "document_name": "国电电力",
+  "similarity": 0.948037326335907,
+  "candidate_tokens": 731,
+  "candidate_chars": 1133,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_7_child_0",
+  "right_chunk_id": "国电电力_parent_7_child_1",
+  "parent_id": "国电电力_parent_7",
+  "document_name": "国电电力",
+  "similarity": 0.9252234697341919,
+  "candidate_tokens": 571,
+  "candidate_chars": 897,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_7_merged_0",
+  "right_chunk_id": "国电电力_parent_7_child_2",
+  "parent_id": "国电电力_parent_7",
+  "document_name": "国电电力",
+  "similarity": 0.9247324466705322,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1549,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_8_child_0",
+  "right_chunk_id": "国电电力_parent_8_child_1",
+  "parent_id": "国电电力_parent_8",
+  "document_name": "国电电力",
+  "similarity": 0.8991025686264038,
+  "candidate_tokens": 571,
+  "candidate_chars": 888,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_8_merged_0",
+  "right_chunk_id": "国电电力_parent_8_child_2",
+  "parent_id": "国电电力_parent_8",
+  "document_name": "国电电力",
+  "similarity": 0.7756390571594238,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1586,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "国电电力_parent_9_child_0",
+  "right_chunk_id": "国电电力_parent_9_child_1",
+  "parent_id": "国电电力_parent_9",
+  "document_name": "国电电力",
+  "similarity": 0.8193861246109009,
+  "candidate_tokens": 571,
+  "candidate_chars": 917,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "国电电力_parent_9_child_1",
+  "right_chunk_id": "国电电力_parent_9_child_2",
+  "parent_id": "国电电力_parent_9",
+  "document_name": "国电电力",
+  "similarity": 0.8342533111572266,
+  "candidate_tokens": 624,
+  "candidate_chars": 1085,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}

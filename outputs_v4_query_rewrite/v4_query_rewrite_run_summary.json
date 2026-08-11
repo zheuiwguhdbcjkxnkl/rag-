@@ -1,0 +1,14 @@
+{
+  "query_rewrite": {
+    "success_count": 50,
+    "changed_count": 49,
+    "fallback_count": 0,
+    "rewrite_total_tokens": 7852
+  },
+  "valid_metric_counts": {
+    "context_recall": 50,
+    "faithfulness": 50,
+    "answer_relevancy": 50,
+    "context_precision": 50
+  }
+}

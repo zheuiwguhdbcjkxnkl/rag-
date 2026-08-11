@@ -1,0 +1,95 @@
+# 金融RAG系统V2配置文件
+# Version: 2.0
+# Date: 2026-08-06
+
+# 数据路径配置
+paths:
+  raw_data: "data/raw"
+  processed_blocks: "data/processed/blocks"
+  processed_multimodal: "data/processed/multimodal"
+  processed_chunks: "data/processed/chunks_v2_semantic_merge"
+  chroma_db: "data/chroma_db_v2_semantic_merge"
+  test_dataset: "data/test_dataset.jsonl"
+  outputs: "outputs_v2_semantic_merge"
+
+# 文档列表
+documents:
+  - "中金公司2025年中期报告.pdf"
+  - "同仁堂研报.pdf"
+  - "国电电力.pdf"
+  - "润本股份.pdf"
+  - "芯片发展.pdf"
+
+# 分块配置
+chunking:
+  strategy: "parent-child-semantic-merge"
+  parent:
+    min_size: 800
+    max_size: 1000
+    overlap: 50
+  child:
+    min_size: 200
+    max_size: 300
+    overlap: 30
+  semantic_merge:
+    enabled: true
+    similarity_threshold: 0.85
+    candidate_thresholds:
+      - 0.65
+      - 0.70
+      - 0.75
+      - 0.80
+      - 0.85
+    min_merge_tokens: 200
+    max_merge_tokens: 600
+
+# Embedding配置
+embedding:
+  model_name: "D:/UserData/Documents/zg5/5 模型/bge-large-zh-v1.5"
+  dimension: 1024
+  device: "cpu"
+  batch_size: 32
+
+# 向量库配置
+vectorstore:
+  type: "chroma"
+  collection_name: "financial_rag_v2_semantic_merge"
+  distance_metric: "cosine"
+
+# 检索配置
+retrieval:
+  top_k: 3
+  score_threshold: 0.0
+
+# 生成配置
+generation:
+  model: "deepseek-chat"
+  api_key_env: "DEEPSEEK_API_KEY"
+  temperature: 0.1
+  max_tokens: 2000
+
+# 评估配置
+evaluation:
+  framework: "ragas"
+  metrics:
+    - "context_recall"
+    - "faithfulness"
+    - "answer_relevancy"
+    - "context_precision"
+  target_scores:
+    average: 0.65
+    context_recall: 0.70
+    faithfulness: 0.75
+
+# 测试集配置
+testset:
+  total_questions: 50
+  question_types:
+    事实查询: 10
+    对比分析: 8
+    趋势判断: 6
+    表格检索: 8
+    数值计算: 6
+    多文档推理: 5
+    图表理解: 4
+    否定查询: 3

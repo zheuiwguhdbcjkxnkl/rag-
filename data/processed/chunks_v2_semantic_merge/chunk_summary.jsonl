@@ -1,0 +1,45 @@
+{
+  "document_name": "中金公司2025年中期报告",
+  "parent_count": 143,
+  "child_count": 352,
+  "merge_pair_count": 77,
+  "candidate_pair_count": 286,
+  "similarity_threshold": 0.85,
+  "max_merge_tokens": 600
+}
+{
+  "document_name": "同仁堂研报",
+  "parent_count": 23,
+  "child_count": 55,
+  "merge_pair_count": 17,
+  "candidate_pair_count": 49,
+  "similarity_threshold": 0.85,
+  "max_merge_tokens": 600
+}
+{
+  "document_name": "国电电力",
+  "parent_count": 10,
+  "child_count": 24,
+  "merge_pair_count": 6,
+  "candidate_pair_count": 20,
+  "similarity_threshold": 0.85,
+  "max_merge_tokens": 600
+}
+{
+  "document_name": "润本股份",
+  "parent_count": 7,
+  "child_count": 16,
+  "merge_pair_count": 6,
+  "candidate_pair_count": 15,
+  "similarity_threshold": 0.85,
+  "max_merge_tokens": 600
+}
+{
+  "document_name": "芯片发展",
+  "parent_count": 15,
+  "child_count": 33,
+  "merge_pair_count": 12,
+  "candidate_pair_count": 30,
+  "similarity_threshold": 0.85,
+  "max_merge_tokens": 600
+}

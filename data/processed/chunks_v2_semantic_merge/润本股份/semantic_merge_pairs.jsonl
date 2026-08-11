@@ -1,0 +1,60 @@
+{
+  "merged_chunk_id": "润本股份_parent_1_merged_0",
+  "source_ids": [
+    "润本股份_parent_1_child_0",
+    "润本股份_parent_1_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8806314468383789,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "润本股份_parent_2_merged_0",
+  "source_ids": [
+    "润本股份_parent_2_child_0",
+    "润本股份_parent_2_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8735737204551697,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "润本股份_parent_3_merged_0",
+  "source_ids": [
+    "润本股份_parent_3_child_0",
+    "润本股份_parent_3_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8865582942962646,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "润本股份_parent_4_merged_0",
+  "source_ids": [
+    "润本股份_parent_4_child_0",
+    "润本股份_parent_4_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8721280694007874,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "润本股份_parent_5_merged_0",
+  "source_ids": [
+    "润本股份_parent_5_child_0",
+    "润本股份_parent_5_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8853001594543457,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "润本股份_parent_6_merged_0",
+  "source_ids": [
+    "润本股份_parent_6_child_0",
+    "润本股份_parent_6_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8700183033943176,
+  "candidate_tokens": 571
+}

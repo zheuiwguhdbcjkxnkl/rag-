@@ -1,0 +1,637 @@
+{
+  "left_chunk_id": "同仁堂研报_parent_0_child_0",
+  "right_chunk_id": "同仁堂研报_parent_0_child_1",
+  "parent_id": "同仁堂研报_parent_0",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8678818345069885,
+  "candidate_tokens": 571,
+  "candidate_chars": 990,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_0_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_0_child_2",
+  "parent_id": "同仁堂研报_parent_0",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8835310935974121,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1772,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_1_child_0",
+  "right_chunk_id": "同仁堂研报_parent_1_child_1",
+  "parent_id": "同仁堂研报_parent_1",
+  "document_name": "同仁堂研报",
+  "similarity": 0.6267175078392029,
+  "candidate_tokens": 571,
+  "candidate_chars": 1015,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_1_child_1",
+  "right_chunk_id": "同仁堂研报_parent_1_child_2",
+  "parent_id": "同仁堂研报_parent_1",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8569746017456055,
+  "candidate_tokens": 731,
+  "candidate_chars": 1110,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_2_child_0",
+  "right_chunk_id": "同仁堂研报_parent_2_child_1",
+  "parent_id": "同仁堂研报_parent_2",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9014703631401062,
+  "candidate_tokens": 571,
+  "candidate_chars": 1075,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_2_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_2_child_2",
+  "parent_id": "同仁堂研报_parent_2",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9125180244445801,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1878,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_3_child_0",
+  "right_chunk_id": "同仁堂研报_parent_3_child_1",
+  "parent_id": "同仁堂研报_parent_3",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9113290309906006,
+  "candidate_tokens": 570,
+  "candidate_chars": 1005,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_3_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_3_child_2",
+  "parent_id": "同仁堂研报_parent_3",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8357678055763245,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1809,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_4_child_0",
+  "right_chunk_id": "同仁堂研报_parent_4_child_1",
+  "parent_id": "同仁堂研报_parent_4",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8184873461723328,
+  "candidate_tokens": 571,
+  "candidate_chars": 886,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_4_child_1",
+  "right_chunk_id": "同仁堂研报_parent_4_child_2",
+  "parent_id": "同仁堂研报_parent_4",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8710992336273193,
+  "candidate_tokens": 731,
+  "candidate_chars": 1096,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_5_child_0",
+  "right_chunk_id": "同仁堂研报_parent_5_child_1",
+  "parent_id": "同仁堂研报_parent_5",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9261922240257263,
+  "candidate_tokens": 571,
+  "candidate_chars": 854,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_5_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_5_child_2",
+  "parent_id": "同仁堂研报_parent_5",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8769676089286804,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1519,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_6_child_0",
+  "right_chunk_id": "同仁堂研报_parent_6_child_1",
+  "parent_id": "同仁堂研报_parent_6",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8903684616088867,
+  "candidate_tokens": 571,
+  "candidate_chars": 1289,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_6_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_6_child_2",
+  "parent_id": "同仁堂研报_parent_6",
+  "document_name": "同仁堂研报",
+  "similarity": 0.848748505115509,
+  "candidate_tokens": 1002,
+  "candidate_chars": 2289,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_7_child_0",
+  "right_chunk_id": "同仁堂研报_parent_7_child_1",
+  "parent_id": "同仁堂研报_parent_7",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8953947424888611,
+  "candidate_tokens": 571,
+  "candidate_chars": 1237,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_7_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_7_child_2",
+  "parent_id": "同仁堂研报_parent_7",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7300338745117188,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1898,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_8_child_0",
+  "right_chunk_id": "同仁堂研报_parent_8_child_1",
+  "parent_id": "同仁堂研报_parent_8",
+  "document_name": "同仁堂研报",
+  "similarity": 0.6565245389938354,
+  "candidate_tokens": 571,
+  "candidate_chars": 793,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_8_child_1",
+  "right_chunk_id": "同仁堂研报_parent_8_child_2",
+  "parent_id": "同仁堂研报_parent_8",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7594676613807678,
+  "candidate_tokens": 731,
+  "candidate_chars": 1350,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_9_child_0",
+  "right_chunk_id": "同仁堂研报_parent_9_child_1",
+  "parent_id": "同仁堂研报_parent_9",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8987464904785156,
+  "candidate_tokens": 571,
+  "candidate_chars": 1181,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_9_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_9_child_2",
+  "parent_id": "同仁堂研报_parent_9",
+  "document_name": "同仁堂研报",
+  "similarity": 0.79144287109375,
+  "candidate_tokens": 999,
+  "candidate_chars": 2060,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_10_child_0",
+  "right_chunk_id": "同仁堂研报_parent_10_child_1",
+  "parent_id": "同仁堂研报_parent_10",
+  "document_name": "同仁堂研报",
+  "similarity": 0.775439977645874,
+  "candidate_tokens": 571,
+  "candidate_chars": 1241,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_10_child_1",
+  "right_chunk_id": "同仁堂研报_parent_10_child_2",
+  "parent_id": "同仁堂研报_parent_10",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8817254304885864,
+  "candidate_tokens": 731,
+  "candidate_chars": 1426,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_11_child_0",
+  "right_chunk_id": "同仁堂研报_parent_11_child_1",
+  "parent_id": "同仁堂研报_parent_11",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7494388222694397,
+  "candidate_tokens": 571,
+  "candidate_chars": 891,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_11_child_1",
+  "right_chunk_id": "同仁堂研报_parent_11_child_2",
+  "parent_id": "同仁堂研报_parent_11",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7626508474349976,
+  "candidate_tokens": 729,
+  "candidate_chars": 1262,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_12_child_0",
+  "right_chunk_id": "同仁堂研报_parent_12_child_1",
+  "parent_id": "同仁堂研报_parent_12",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9166887402534485,
+  "candidate_tokens": 571,
+  "candidate_chars": 1128,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_12_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_12_child_2",
+  "parent_id": "同仁堂研报_parent_12",
+  "document_name": "同仁堂研报",
+  "similarity": 0.857012927532196,
+  "candidate_tokens": 1002,
+  "candidate_chars": 2069,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_13_child_0",
+  "right_chunk_id": "同仁堂研报_parent_13_child_1",
+  "parent_id": "同仁堂研报_parent_13",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8635244369506836,
+  "candidate_tokens": 571,
+  "candidate_chars": 1037,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_13_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_13_child_2",
+  "parent_id": "同仁堂研报_parent_13",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7200610637664795,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1713,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_14_child_0",
+  "right_chunk_id": "同仁堂研报_parent_14_child_1",
+  "parent_id": "同仁堂研报_parent_14",
+  "document_name": "同仁堂研报",
+  "similarity": 0.861839234828949,
+  "candidate_tokens": 571,
+  "candidate_chars": 898,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_14_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_14_child_2",
+  "parent_id": "同仁堂研报_parent_14",
+  "document_name": "同仁堂研报",
+  "similarity": 0.894007682800293,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1578,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_15_child_0",
+  "right_chunk_id": "同仁堂研报_parent_15_child_1",
+  "parent_id": "同仁堂研报_parent_15",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8984514474868774,
+  "candidate_tokens": 571,
+  "candidate_chars": 890,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_15_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_15_child_2",
+  "parent_id": "同仁堂研报_parent_15",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8675299286842346,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1557,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_16_child_0",
+  "right_chunk_id": "同仁堂研报_parent_16_child_1",
+  "parent_id": "同仁堂研报_parent_16",
+  "document_name": "同仁堂研报",
+  "similarity": 0.6226862668991089,
+  "candidate_tokens": 571,
+  "candidate_chars": 972,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_16_child_1",
+  "right_chunk_id": "同仁堂研报_parent_16_child_2",
+  "parent_id": "同仁堂研报_parent_16",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8420495390892029,
+  "candidate_tokens": 731,
+  "candidate_chars": 1251,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_17_child_0",
+  "right_chunk_id": "同仁堂研报_parent_17_child_1",
+  "parent_id": "同仁堂研报_parent_17",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7399884462356567,
+  "candidate_tokens": 571,
+  "candidate_chars": 1176,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_17_child_1",
+  "right_chunk_id": "同仁堂研报_parent_17_child_2",
+  "parent_id": "同仁堂研报_parent_17",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7349141240119934,
+  "candidate_tokens": 731,
+  "candidate_chars": 1408,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_18_child_0",
+  "right_chunk_id": "同仁堂研报_parent_18_child_1",
+  "parent_id": "同仁堂研报_parent_18",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9010739326477051,
+  "candidate_tokens": 571,
+  "candidate_chars": 879,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_18_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_18_child_2",
+  "parent_id": "同仁堂研报_parent_18",
+  "document_name": "同仁堂研报",
+  "similarity": 0.7486171722412109,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1501,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_19_child_0",
+  "right_chunk_id": "同仁堂研报_parent_19_child_1",
+  "parent_id": "同仁堂研报_parent_19",
+  "document_name": "同仁堂研报",
+  "similarity": 0.823952317237854,
+  "candidate_tokens": 571,
+  "candidate_chars": 869,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_19_child_1",
+  "right_chunk_id": "同仁堂研报_parent_19_child_2",
+  "parent_id": "同仁堂研报_parent_19",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9517711997032166,
+  "candidate_tokens": 731,
+  "candidate_chars": 1144,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_20_child_0",
+  "right_chunk_id": "同仁堂研报_parent_20_child_1",
+  "parent_id": "同仁堂研报_parent_20",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9199383854866028,
+  "candidate_tokens": 571,
+  "candidate_chars": 819,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_20_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_20_child_2",
+  "parent_id": "同仁堂研报_parent_20",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8942835330963135,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1497,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_21_child_0",
+  "right_chunk_id": "同仁堂研报_parent_21_child_1",
+  "parent_id": "同仁堂研报_parent_21",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8975290656089783,
+  "candidate_tokens": 571,
+  "candidate_chars": 887,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_21_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_21_child_2",
+  "parent_id": "同仁堂研报_parent_21",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8898032903671265,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1548,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_22_child_0",
+  "right_chunk_id": "同仁堂研报_parent_22_child_1",
+  "parent_id": "同仁堂研报_parent_22",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8808588981628418,
+  "candidate_tokens": 571,
+  "candidate_chars": 904,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_22_merged_0",
+  "right_chunk_id": "同仁堂研报_parent_22_child_2",
+  "parent_id": "同仁堂研报_parent_22",
+  "document_name": "同仁堂研报",
+  "similarity": 0.625102698802948,
+  "candidate_tokens": 842,
+  "candidate_chars": 1345,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_22_child_2",
+  "right_chunk_id": "同仁堂研报_parent_22_child_3",
+  "parent_id": "同仁堂研报_parent_22",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9041765928268433,
+  "candidate_tokens": 571,
+  "candidate_chars": 936,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_22_merged_1",
+  "right_chunk_id": "同仁堂研报_parent_22_child_4",
+  "parent_id": "同仁堂研报_parent_22",
+  "document_name": "同仁堂研报",
+  "similarity": 0.8913286328315735,
+  "candidate_tokens": 842,
+  "candidate_chars": 1392,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "同仁堂研报_parent_22_child_4",
+  "right_chunk_id": "同仁堂研报_parent_22_child_5",
+  "parent_id": "同仁堂研报_parent_22",
+  "document_name": "同仁堂研报",
+  "similarity": 0.9391064047813416,
+  "candidate_tokens": 521,
+  "candidate_chars": 886,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}

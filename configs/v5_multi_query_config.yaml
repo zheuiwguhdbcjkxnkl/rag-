@@ -1,0 +1,71 @@
+# 金融 RAG 系统 V5 多表示 Query 优化配置
+# Version: 5.0
+# Date: 2026-08-07
+
+paths:
+  processed_chunks: "data/processed/chunks_v2_semantic_merge"
+  chroma_db: "data/chroma_db_v2_semantic_merge"
+  test_dataset: "data/test_dataset.jsonl"
+  outputs: "outputs_v5_multi_query"
+  reports: "reports/v5_multi_query"
+
+embedding:
+  model_name: "D:/UserData/Documents/zg5/5 模型/bge-large-zh-v1.5"
+  dimension: 1024
+  device: "cpu"
+  batch_size: 32
+
+vectorstore:
+  type: "chroma"
+  collection_name: "financial_rag_v2_semantic_merge"
+  distance_metric: "cosine"
+
+retrieval:
+  baseline_top_k: 3
+  final_top_k: 3
+  semantic_candidate_k: 20
+  bm25_candidate_k: 20
+  rrf_candidate_k: 20
+  rrf_k: 60
+  mmr_lambda: 0.70
+  score_threshold: 0.0
+
+reranker:
+  enabled: true
+  model_name: "D:/UserData/Documents/zg5/5 模型/bge-reranker-v2-m3"
+  device: "cpu"
+  batch_size: 4
+  input_top_k: 10
+
+context_expansion:
+  enabled: true
+  sibling_window: 1
+  max_context_chars: 2200
+
+query_rewrite:
+  model: "deepseek-chat"
+  temperature: 0.0
+  max_tokens: 400
+  max_retries: 3
+
+variants:
+  v5_standalone:
+    mode: "standalone"
+    description: "完整 standalone Query 进入 v3 检索链路"
+  v5_multi_query_fusion:
+    mode: "fusion"
+    description: "原始与 standalone 做语义召回，原始与 keyword 做 BM25，RRF 后精排"
+
+generation:
+  model: "deepseek-chat"
+  api_key_env: "DEEPSEEK_API_KEY"
+  temperature: 0.1
+  max_tokens: 2000
+
+evaluation:
+  framework: "ragas"
+  metrics:
+    - "context_recall"
+    - "faithfulness"
+    - "answer_relevancy"
+    - "context_precision"

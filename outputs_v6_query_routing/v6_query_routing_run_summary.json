@@ -1,0 +1,15 @@
+{
+  "routes": {
+    "keyword": 5,
+    "original": 15,
+    "standalone": 30
+  },
+  "valid_metric_counts": {
+    "context_recall": 50,
+    "faithfulness": 50,
+    "answer_relevancy": 50,
+    "context_precision": 50
+  },
+  "average_score": 0.7123639738549903,
+  "badcase_count": 25
+}

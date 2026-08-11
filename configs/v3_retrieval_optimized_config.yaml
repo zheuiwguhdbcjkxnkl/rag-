@@ -1,0 +1,89 @@
+# 金融RAG系统V3检索优化配置文件
+# Version: 3.0
+# Date: 2026-08-06
+# 目标：不改变v2分块和生成模型，只优化检索链路，并按阶段对比效果。
+
+paths:
+  processed_chunks: "data/processed/chunks_v2_semantic_merge"
+  chroma_db: "data/chroma_db_v2_semantic_merge"
+  test_dataset: "data/test_dataset.jsonl"
+  outputs: "outputs_v3_retrieval_optimized"
+  reports: "reports/v3_retrieval_optimized"
+
+embedding:
+  model_name: "D:/UserData/Documents/zg5/5 模型/bge-large-zh-v1.5"
+  dimension: 1024
+  device: "cpu"
+  batch_size: 32
+
+vectorstore:
+  type: "chroma"
+  collection_name: "financial_rag_v2_semantic_merge"
+  distance_metric: "cosine"
+
+retrieval:
+  baseline_top_k: 3
+  final_top_k: 3
+  semantic_candidate_k: 20
+  bm25_candidate_k: 20
+  rrf_candidate_k: 20
+  rrf_k: 60
+  mmr_lambda: 0.70
+  score_threshold: 0.0
+
+reranker:
+  enabled: true
+  model_name: "D:/UserData/Documents/zg5/5 模型/bge-reranker-v2-m3"
+  device: "cpu"
+  batch_size: 4
+  input_top_k: 10
+
+context_expansion:
+  enabled: true
+  sibling_window: 1
+  max_context_chars: 2200
+
+generation:
+  model: "deepseek-chat"
+  api_key_env: "DEEPSEEK_API_KEY"
+  temperature: 0.1
+  max_tokens: 2000
+
+evaluation:
+  framework: "ragas"
+  metrics:
+    - "context_recall"
+    - "faithfulness"
+    - "answer_relevancy"
+    - "context_precision"
+  target_scores:
+    average: 0.65
+    context_recall: 0.70
+    faithfulness: 0.75
+
+stage_evaluation:
+  stages:
+    - stage_0_v2_baseline
+    - stage_1_semantic_candidate
+    - stage_2_bm25
+    - stage_3_hybrid_rrf
+    - stage_4_hybrid_reranker
+    - stage_5_reranker_mmr
+    - stage_6_context_expansion
+  focus_sample_indexes:
+    - 2
+    - 6
+    - 7
+    - 8
+    - 10
+    - 16
+    - 17
+  retrieval_regression_ids:
+    - test_004
+    - test_010
+    - test_018
+    - test_032
+    - test_034
+    - test_035
+    - test_040
+    - test_046

@@ -1,0 +1,27 @@
+{
+  "sample_count": 50,
+  "document_hit_rate": 1.0,
+  "document_coverage_avg": 0.909,
+  "keyword_hit_rate_avg": 0.3983333333333333,
+  "keyword_hit_rate_median": 0.3333333333333333,
+  "by_difficulty": {
+    "easy": {
+      "count": 10,
+      "document_hit_rate": 1.0,
+      "document_coverage_avg": 1.0,
+      "keyword_hit_rate_avg": 0.5833333333333334
+    },
+    "medium": {
+      "count": 22,
+      "document_hit_rate": 1.0,
+      "document_coverage_avg": 1.0,
+      "keyword_hit_rate_avg": 0.4166666666666667
+    },
+    "hard": {
+      "count": 18,
+      "document_hit_rate": 1.0,
+      "document_coverage_avg": 0.7472222222222222,
+      "keyword_hit_rate_avg": 0.27314814814814814
+    }
+  }
+}

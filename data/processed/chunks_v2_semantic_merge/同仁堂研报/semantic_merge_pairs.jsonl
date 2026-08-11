@@ -1,0 +1,170 @@
+{
+  "merged_chunk_id": "同仁堂研报_parent_0_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_0_child_0",
+    "同仁堂研报_parent_0_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8678818345069885,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_2_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_2_child_0",
+    "同仁堂研报_parent_2_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9014703631401062,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_3_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_3_child_0",
+    "同仁堂研报_parent_3_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9113290309906006,
+  "candidate_tokens": 570
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_5_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_5_child_0",
+    "同仁堂研报_parent_5_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9261922240257263,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_6_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_6_child_0",
+    "同仁堂研报_parent_6_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8903684616088867,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_7_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_7_child_0",
+    "同仁堂研报_parent_7_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8953947424888611,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_9_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_9_child_0",
+    "同仁堂研报_parent_9_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8987464904785156,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_12_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_12_child_0",
+    "同仁堂研报_parent_12_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9166887402534485,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_13_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_13_child_0",
+    "同仁堂研报_parent_13_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8635244369506836,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_14_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_14_child_0",
+    "同仁堂研报_parent_14_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.861839234828949,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_15_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_15_child_0",
+    "同仁堂研报_parent_15_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8984514474868774,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_18_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_18_child_0",
+    "同仁堂研报_parent_18_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9010739326477051,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_20_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_20_child_0",
+    "同仁堂研报_parent_20_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9199383854866028,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_21_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_21_child_0",
+    "同仁堂研报_parent_21_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8975290656089783,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_22_merged_0",
+  "source_ids": [
+    "同仁堂研报_parent_22_child_0",
+    "同仁堂研报_parent_22_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8808588981628418,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_22_merged_1",
+  "source_ids": [
+    "同仁堂研报_parent_22_child_2",
+    "同仁堂研报_parent_22_child_3"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9041765928268433,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "同仁堂研报_parent_22_merged_2",
+  "source_ids": [
+    "同仁堂研报_parent_22_child_4",
+    "同仁堂研报_parent_22_child_5"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9391064047813416,
+  "candidate_tokens": 521
+}

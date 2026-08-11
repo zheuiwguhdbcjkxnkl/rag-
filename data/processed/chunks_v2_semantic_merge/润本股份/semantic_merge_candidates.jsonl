@@ -1,0 +1,195 @@
+{
+  "left_chunk_id": "润本股份_parent_0_child_0",
+  "right_chunk_id": "润本股份_parent_0_child_1",
+  "parent_id": "润本股份_parent_0",
+  "document_name": "润本股份",
+  "similarity": 0.6302839517593384,
+  "candidate_tokens": 571,
+  "candidate_chars": 1020,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_0_child_1",
+  "right_chunk_id": "润本股份_parent_0_child_2",
+  "parent_id": "润本股份_parent_0",
+  "document_name": "润本股份",
+  "similarity": 0.7917141914367676,
+  "candidate_tokens": 731,
+  "candidate_chars": 1248,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_1_child_0",
+  "right_chunk_id": "润本股份_parent_1_child_1",
+  "parent_id": "润本股份_parent_1",
+  "document_name": "润本股份",
+  "similarity": 0.8806314468383789,
+  "candidate_tokens": 571,
+  "candidate_chars": 905,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_1_merged_0",
+  "right_chunk_id": "润本股份_parent_1_child_2",
+  "parent_id": "润本股份_parent_1",
+  "document_name": "润本股份",
+  "similarity": 0.7173634171485901,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1515,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_2_child_0",
+  "right_chunk_id": "润本股份_parent_2_child_1",
+  "parent_id": "润本股份_parent_2",
+  "document_name": "润本股份",
+  "similarity": 0.8735737204551697,
+  "candidate_tokens": 571,
+  "candidate_chars": 802,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_2_merged_0",
+  "right_chunk_id": "润本股份_parent_2_child_2",
+  "parent_id": "润本股份_parent_2",
+  "document_name": "润本股份",
+  "similarity": 0.854943573474884,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1412,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_3_child_0",
+  "right_chunk_id": "润本股份_parent_3_child_1",
+  "parent_id": "润本股份_parent_3",
+  "document_name": "润本股份",
+  "similarity": 0.8865582942962646,
+  "candidate_tokens": 571,
+  "candidate_chars": 809,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_3_merged_0",
+  "right_chunk_id": "润本股份_parent_3_child_2",
+  "parent_id": "润本股份_parent_3",
+  "document_name": "润本股份",
+  "similarity": 0.8626818656921387,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1375,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_4_child_0",
+  "right_chunk_id": "润本股份_parent_4_child_1",
+  "parent_id": "润本股份_parent_4",
+  "document_name": "润本股份",
+  "similarity": 0.8721280694007874,
+  "candidate_tokens": 571,
+  "candidate_chars": 823,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_4_merged_0",
+  "right_chunk_id": "润本股份_parent_4_child_2",
+  "parent_id": "润本股份_parent_4",
+  "document_name": "润本股份",
+  "similarity": 0.8951255679130554,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1452,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_5_child_0",
+  "right_chunk_id": "润本股份_parent_5_child_1",
+  "parent_id": "润本股份_parent_5",
+  "document_name": "润本股份",
+  "similarity": 0.8853001594543457,
+  "candidate_tokens": 571,
+  "candidate_chars": 925,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_5_merged_0",
+  "right_chunk_id": "润本股份_parent_5_child_2",
+  "parent_id": "润本股份_parent_5",
+  "document_name": "润本股份",
+  "similarity": 0.6918225288391113,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1606,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_6_child_0",
+  "right_chunk_id": "润本股份_parent_6_child_1",
+  "parent_id": "润本股份_parent_6",
+  "document_name": "润本股份",
+  "similarity": 0.8700183033943176,
+  "candidate_tokens": 571,
+  "candidate_chars": 913,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "润本股份_parent_6_merged_0",
+  "right_chunk_id": "润本股份_parent_6_child_2",
+  "parent_id": "润本股份_parent_6",
+  "document_name": "润本股份",
+  "similarity": 0.9188848733901978,
+  "candidate_tokens": 842,
+  "candidate_chars": 1355,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "润本股份_parent_6_child_2",
+  "right_chunk_id": "润本股份_parent_6_child_3",
+  "parent_id": "润本股份_parent_6",
+  "document_name": "润本股份",
+  "similarity": 0.8365001678466797,
+  "candidate_tokens": 562,
+  "candidate_chars": 944,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}

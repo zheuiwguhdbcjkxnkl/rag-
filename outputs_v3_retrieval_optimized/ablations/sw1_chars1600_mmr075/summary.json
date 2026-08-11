@@ -1,0 +1,36 @@
+{
+  "name": "sw1_chars1600_mmr075",
+  "parameters": {
+    "sibling_window": 1,
+    "max_context_chars": 1600,
+    "mmr_lambda": 0.75
+  },
+  "selection_score": 0.7252666666666667,
+  "summary": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.9343333333333333,
+    "keyword_hit_rate_avg": 0.4116666666666667,
+    "keyword_hit_rate_median": 0.375,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.6
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.45075757575757575
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.8175925925925926,
+        "keyword_hit_rate_avg": 0.25925925925925924
+      }
+    }
+  }
+}

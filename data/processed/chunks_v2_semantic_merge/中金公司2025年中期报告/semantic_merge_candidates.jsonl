@@ -1,0 +1,3718 @@
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_0_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_0_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_0",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8167128562927246,
+  "candidate_tokens": 571,
+  "candidate_chars": 1016,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_0_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_0_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_0",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8689078092575073,
+  "candidate_tokens": 731,
+  "candidate_chars": 1087,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_1_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_1_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_1",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8348259925842285,
+  "candidate_tokens": 571,
+  "candidate_chars": 859,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_1_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_1_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_1",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8997945189476013,
+  "candidate_tokens": 730,
+  "candidate_chars": 1150,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_2_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_2_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_2",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7712279558181763,
+  "candidate_tokens": 571,
+  "candidate_chars": 882,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_2_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_2_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_2",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7324503660202026,
+  "candidate_tokens": 731,
+  "candidate_chars": 1165,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_3_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_3_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_3",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7921270132064819,
+  "candidate_tokens": 571,
+  "candidate_chars": 900,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_3_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_3_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_3",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8576802015304565,
+  "candidate_tokens": 729,
+  "candidate_chars": 1133,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_4_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_4_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_4",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8311320543289185,
+  "candidate_tokens": 571,
+  "candidate_chars": 919,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_4_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_4_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_4",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9172943234443665,
+  "candidate_tokens": 731,
+  "candidate_chars": 1139,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_5_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_5_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_5",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8997553586959839,
+  "candidate_tokens": 571,
+  "candidate_chars": 1302,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_5_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_5_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_5",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8383176326751709,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1989,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_6_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_6_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_6",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8539280295372009,
+  "candidate_tokens": 571,
+  "candidate_chars": 1013,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_6_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_6_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_6",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8335357308387756,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1830,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_7_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_7_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_7",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8899725675582886,
+  "candidate_tokens": 571,
+  "candidate_chars": 1038,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_7_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_7_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_7",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8974589109420776,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1811,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_8_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_8_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_8",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8325004577636719,
+  "candidate_tokens": 571,
+  "candidate_chars": 951,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_8_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_8_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_8",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9548786878585815,
+  "candidate_tokens": 731,
+  "candidate_chars": 1218,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_9_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_9_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_9",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9286956787109375,
+  "candidate_tokens": 571,
+  "candidate_chars": 980,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_9_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_9_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_9",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.917634129524231,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1764,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_10_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_10_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_10",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8363870978355408,
+  "candidate_tokens": 571,
+  "candidate_chars": 1061,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_10_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_10_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_10",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9412537813186646,
+  "candidate_tokens": 730,
+  "candidate_chars": 1255,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_11_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_11_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_11",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8076474070549011,
+  "candidate_tokens": 571,
+  "candidate_chars": 959,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_11_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_11_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_11",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.91523277759552,
+  "candidate_tokens": 731,
+  "candidate_chars": 1419,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_12_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_12_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_12",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.823012113571167,
+  "candidate_tokens": 571,
+  "candidate_chars": 1101,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_12_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_12_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_12",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8348937034606934,
+  "candidate_tokens": 731,
+  "candidate_chars": 1281,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_13_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_13_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_13",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8621332049369812,
+  "candidate_tokens": 571,
+  "candidate_chars": 1008,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_13_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_13_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_13",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7914307713508606,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1801,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_14_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_14_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_14",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8956781625747681,
+  "candidate_tokens": 571,
+  "candidate_chars": 1049,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_14_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_14_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_14",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8951085805892944,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1804,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_15_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_15_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_15",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9461729526519775,
+  "candidate_tokens": 571,
+  "candidate_chars": 1050,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_15_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_15_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_15",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8929306268692017,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1799,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_16_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_16_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_16",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8802798986434937,
+  "candidate_tokens": 571,
+  "candidate_chars": 950,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_16_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_16_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_16",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7240511775016785,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1579,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_17_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_17_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_17",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9173409938812256,
+  "candidate_tokens": 571,
+  "candidate_chars": 1003,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_17_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_17_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_17",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8681818246841431,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1762,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_18_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_18_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_18",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.802131175994873,
+  "candidate_tokens": 571,
+  "candidate_chars": 1060,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_18_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_18_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_18",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9111161828041077,
+  "candidate_tokens": 729,
+  "candidate_chars": 1428,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_19_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_19_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_19",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9292495250701904,
+  "candidate_tokens": 571,
+  "candidate_chars": 999,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_19_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_19_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_19",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7645957469940186,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1678,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_20_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_20_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_20",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.950664758682251,
+  "candidate_tokens": 571,
+  "candidate_chars": 951,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_20_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_20_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_20",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.924484372138977,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1629,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_21_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_21_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_21",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8540297746658325,
+  "candidate_tokens": 571,
+  "candidate_chars": 1034,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_21_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_21_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_21",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8699461221694946,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1796,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_22_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_22_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_22",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8159646391868591,
+  "candidate_tokens": 571,
+  "candidate_chars": 1023,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_22_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_22_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_22",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8820600509643555,
+  "candidate_tokens": 731,
+  "candidate_chars": 1158,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_23_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_23_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_23",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7815968990325928,
+  "candidate_tokens": 571,
+  "candidate_chars": 980,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_23_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_23_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_23",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8754349946975708,
+  "candidate_tokens": 731,
+  "candidate_chars": 1227,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_24_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_24_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_24",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8884117007255554,
+  "candidate_tokens": 571,
+  "candidate_chars": 999,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_24_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_24_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_24",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8102742433547974,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1677,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_25_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_25_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_25",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8019166588783264,
+  "candidate_tokens": 571,
+  "candidate_chars": 942,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_25_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_25_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_25",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8585533499717712,
+  "candidate_tokens": 731,
+  "candidate_chars": 1130,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_26_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_26_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_26",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7507108449935913,
+  "candidate_tokens": 571,
+  "candidate_chars": 880,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_26_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_26_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_26",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7894719839096069,
+  "candidate_tokens": 731,
+  "candidate_chars": 1138,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_27_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_27_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_27",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8312941789627075,
+  "candidate_tokens": 571,
+  "candidate_chars": 877,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_27_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_27_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_27",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8270214200019836,
+  "candidate_tokens": 731,
+  "candidate_chars": 1110,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_28_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_28_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_28",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8837873935699463,
+  "candidate_tokens": 571,
+  "candidate_chars": 867,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_28_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_28_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_28",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8924221396446228,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1536,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_29_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_29_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_29",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8149725198745728,
+  "candidate_tokens": 571,
+  "candidate_chars": 874,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_29_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_29_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_29",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8574490547180176,
+  "candidate_tokens": 731,
+  "candidate_chars": 1116,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_30_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_30_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_30",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8086588382720947,
+  "candidate_tokens": 571,
+  "candidate_chars": 917,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_30_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_30_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_30",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8948516845703125,
+  "candidate_tokens": 731,
+  "candidate_chars": 1180,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_31_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_31_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_31",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9157034158706665,
+  "candidate_tokens": 571,
+  "candidate_chars": 913,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_31_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_31_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_31",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.930372953414917,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1637,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_32_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_32_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_32",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8865777254104614,
+  "candidate_tokens": 571,
+  "candidate_chars": 1048,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_32_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_32_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_32",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.798656702041626,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1906,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_33_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_33_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_33",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8527138233184814,
+  "candidate_tokens": 571,
+  "candidate_chars": 1080,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_33_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_33_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_33",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8407534956932068,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1896,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_34_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_34_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_34",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9154124855995178,
+  "candidate_tokens": 571,
+  "candidate_chars": 967,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_34_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_34_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_34",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.850752592086792,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1688,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_35_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_35_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_35",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8183900117874146,
+  "candidate_tokens": 571,
+  "candidate_chars": 885,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_35_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_35_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_35",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7517618536949158,
+  "candidate_tokens": 731,
+  "candidate_chars": 1246,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_36_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_36_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_36",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7462974786758423,
+  "candidate_tokens": 571,
+  "candidate_chars": 866,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_36_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_36_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_36",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7155574560165405,
+  "candidate_tokens": 730,
+  "candidate_chars": 1138,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_37_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_37_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_37",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8048796653747559,
+  "candidate_tokens": 571,
+  "candidate_chars": 968,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_37_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_37_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_37",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8611761927604675,
+  "candidate_tokens": 731,
+  "candidate_chars": 1248,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_38_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_38_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_38",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8870681524276733,
+  "candidate_tokens": 571,
+  "candidate_chars": 969,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_38_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_38_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_38",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8815653324127197,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1684,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_39_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_39_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_39",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9351314306259155,
+  "candidate_tokens": 571,
+  "candidate_chars": 986,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_39_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_39_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_39",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9146146774291992,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1718,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_40_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_40_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_40",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9221916794776917,
+  "candidate_tokens": 571,
+  "candidate_chars": 960,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_40_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_40_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_40",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8219226002693176,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1681,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_41_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_41_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_41",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7927494049072266,
+  "candidate_tokens": 571,
+  "candidate_chars": 965,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_41_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_41_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_41",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8457103371620178,
+  "candidate_tokens": 731,
+  "candidate_chars": 1247,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_42_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_42_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_42",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7880246639251709,
+  "candidate_tokens": 571,
+  "candidate_chars": 967,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_42_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_42_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_42",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9119372367858887,
+  "candidate_tokens": 731,
+  "candidate_chars": 1213,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_43_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_43_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_43",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9050764441490173,
+  "candidate_tokens": 571,
+  "candidate_chars": 1050,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_43_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_43_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_43",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.793135941028595,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1812,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_44_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_44_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_44",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8431112170219421,
+  "candidate_tokens": 571,
+  "candidate_chars": 1043,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_44_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_44_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_44",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7935853600502014,
+  "candidate_tokens": 731,
+  "candidate_chars": 1252,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_45_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_45_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_45",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8037434816360474,
+  "candidate_tokens": 571,
+  "candidate_chars": 900,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_45_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_45_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_45",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8139810562133789,
+  "candidate_tokens": 731,
+  "candidate_chars": 1241,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_46_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_46_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_46",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7366819977760315,
+  "candidate_tokens": 571,
+  "candidate_chars": 961,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_46_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_46_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_46",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8306602835655212,
+  "candidate_tokens": 731,
+  "candidate_chars": 1217,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_47_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_47_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_47",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8163591027259827,
+  "candidate_tokens": 571,
+  "candidate_chars": 938,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_47_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_47_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_47",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9396183490753174,
+  "candidate_tokens": 731,
+  "candidate_chars": 1141,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_48_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_48_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_48",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8524254560470581,
+  "candidate_tokens": 571,
+  "candidate_chars": 1004,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_48_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_48_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_48",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7552340030670166,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1703,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_49_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_49_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_49",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9749478101730347,
+  "candidate_tokens": 571,
+  "candidate_chars": 898,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_49_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_49_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_49",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9550406336784363,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1589,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_50_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_50_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_50",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8117805123329163,
+  "candidate_tokens": 571,
+  "candidate_chars": 858,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_50_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_50_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_50",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8317798376083374,
+  "candidate_tokens": 731,
+  "candidate_chars": 1118,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_51_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_51_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_51",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.6875497102737427,
+  "candidate_tokens": 571,
+  "candidate_chars": 935,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_51_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_51_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_51",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9029233455657959,
+  "candidate_tokens": 731,
+  "candidate_chars": 1198,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_52_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_52_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_52",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7982248067855835,
+  "candidate_tokens": 571,
+  "candidate_chars": 910,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_52_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_52_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_52",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.779088020324707,
+  "candidate_tokens": 731,
+  "candidate_chars": 1176,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_53_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_53_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_53",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.830836832523346,
+  "candidate_tokens": 571,
+  "candidate_chars": 903,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_53_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_53_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_53",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.781660795211792,
+  "candidate_tokens": 731,
+  "candidate_chars": 1186,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_54_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_54_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_54",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9570625424385071,
+  "candidate_tokens": 571,
+  "candidate_chars": 917,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_54_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_54_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_54",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9379876852035522,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1651,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_55_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_55_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_55",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9423654079437256,
+  "candidate_tokens": 571,
+  "candidate_chars": 939,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_55_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_55_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_55",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9438020586967468,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1610,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_56_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_56_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_56",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8749493956565857,
+  "candidate_tokens": 571,
+  "candidate_chars": 886,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_56_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_56_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_56",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7788511514663696,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1442,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_57_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_57_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_57",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.6703653931617737,
+  "candidate_tokens": 571,
+  "candidate_chars": 855,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_57_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_57_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_57",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8475918173789978,
+  "candidate_tokens": 731,
+  "candidate_chars": 1270,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_58_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_58_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_58",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9797052145004272,
+  "candidate_tokens": 571,
+  "candidate_chars": 1095,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_58_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_58_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_58",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8733507394790649,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1753,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_59_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_59_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_59",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7764647006988525,
+  "candidate_tokens": 571,
+  "candidate_chars": 659,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_59_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_59_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_59",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7878324389457703,
+  "candidate_tokens": 731,
+  "candidate_chars": 882,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_60_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_60_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_60",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9178162813186646,
+  "candidate_tokens": 571,
+  "candidate_chars": 867,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_60_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_60_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_60",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9584941864013672,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1537,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_61_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_61_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_61",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9006940126419067,
+  "candidate_tokens": 571,
+  "candidate_chars": 829,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_61_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_61_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_61",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9251182675361633,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1443,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_62_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_62_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_62",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8123549222946167,
+  "candidate_tokens": 571,
+  "candidate_chars": 842,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_62_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_62_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_62",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9411032199859619,
+  "candidate_tokens": 731,
+  "candidate_chars": 1146,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_63_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_63_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_63",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9407117366790771,
+  "candidate_tokens": 571,
+  "candidate_chars": 838,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_63_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_63_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_63",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9672685861587524,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1458,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_64_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_64_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_64",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9768084287643433,
+  "candidate_tokens": 571,
+  "candidate_chars": 900,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_64_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_64_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_64",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9608408212661743,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1544,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_65_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_65_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_65",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9274457097053528,
+  "candidate_tokens": 571,
+  "candidate_chars": 839,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_65_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_65_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_65",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9522598385810852,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1486,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_66_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_66_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_66",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9662898182868958,
+  "candidate_tokens": 571,
+  "candidate_chars": 886,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_66_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_66_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_66",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9171173572540283,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1516,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_67_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_67_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_67",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8284000158309937,
+  "candidate_tokens": 571,
+  "candidate_chars": 979,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_67_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_67_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_67",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9166080951690674,
+  "candidate_tokens": 731,
+  "candidate_chars": 1336,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_68_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_68_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_68",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8814175724983215,
+  "candidate_tokens": 571,
+  "candidate_chars": 1069,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_68_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_68_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_68",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7889007925987244,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1777,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_69_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_69_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_69",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8466509580612183,
+  "candidate_tokens": 571,
+  "candidate_chars": 906,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_69_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_69_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_69",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8742085099220276,
+  "candidate_tokens": 731,
+  "candidate_chars": 1093,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_70_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_70_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_70",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7687301635742188,
+  "candidate_tokens": 571,
+  "candidate_chars": 920,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_70_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_70_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_70",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7957268953323364,
+  "candidate_tokens": 731,
+  "candidate_chars": 1159,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_71_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_71_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_71",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7602381706237793,
+  "candidate_tokens": 571,
+  "candidate_chars": 897,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_71_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_71_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_71",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8255435228347778,
+  "candidate_tokens": 731,
+  "candidate_chars": 1090,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_72_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_72_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_72",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8674207925796509,
+  "candidate_tokens": 571,
+  "candidate_chars": 836,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_72_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_72_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_72",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8286439776420593,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1471,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_73_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_73_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_73",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8483059406280518,
+  "candidate_tokens": 571,
+  "candidate_chars": 823,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_73_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_73_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_73",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8137801885604858,
+  "candidate_tokens": 731,
+  "candidate_chars": 1061,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_74_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_74_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_74",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8823943734169006,
+  "candidate_tokens": 571,
+  "candidate_chars": 853,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_74_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_74_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_74",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9444210529327393,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1504,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_75_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_75_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_75",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.835107684135437,
+  "candidate_tokens": 571,
+  "candidate_chars": 865,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_75_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_75_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_75",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.818698525428772,
+  "candidate_tokens": 731,
+  "candidate_chars": 1107,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_76_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_76_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_76",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9243721961975098,
+  "candidate_tokens": 571,
+  "candidate_chars": 871,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_76_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_76_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_76",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8380201458930969,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1514,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_77_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_77_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_77",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8404024839401245,
+  "candidate_tokens": 571,
+  "candidate_chars": 870,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_77_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_77_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_77",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8208990693092346,
+  "candidate_tokens": 731,
+  "candidate_chars": 1095,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_78_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_78_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_78",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8184586763381958,
+  "candidate_tokens": 571,
+  "candidate_chars": 793,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_78_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_78_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_78",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.6925579905509949,
+  "candidate_tokens": 731,
+  "candidate_chars": 1012,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_79_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_79_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_79",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8564279079437256,
+  "candidate_tokens": 571,
+  "candidate_chars": 852,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_79_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_79_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_79",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8468297719955444,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1494,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_80_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_80_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_80",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8248709440231323,
+  "candidate_tokens": 571,
+  "candidate_chars": 802,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_80_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_80_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_80",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8188572525978088,
+  "candidate_tokens": 731,
+  "candidate_chars": 1019,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_81_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_81_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_81",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7967313528060913,
+  "candidate_tokens": 571,
+  "candidate_chars": 843,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_81_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_81_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_81",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8046722412109375,
+  "candidate_tokens": 731,
+  "candidate_chars": 1117,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_82_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_82_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_82",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8686288595199585,
+  "candidate_tokens": 571,
+  "candidate_chars": 864,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_82_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_82_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_82",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8166418075561523,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1517,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_83_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_83_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_83",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8613948822021484,
+  "candidate_tokens": 571,
+  "candidate_chars": 865,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_83_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_83_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_83",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8870399594306946,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1509,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_84_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_84_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_84",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8613430261611938,
+  "candidate_tokens": 571,
+  "candidate_chars": 855,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_84_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_84_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_84",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7810201644897461,
+  "candidate_tokens": 1000,
+  "candidate_chars": 1581,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_85_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_85_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_85",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8643550872802734,
+  "candidate_tokens": 571,
+  "candidate_chars": 965,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_85_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_85_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_85",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8195598721504211,
+  "candidate_tokens": 999,
+  "candidate_chars": 1697,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_86_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_86_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_86",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7781720757484436,
+  "candidate_tokens": 571,
+  "candidate_chars": 882,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_86_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_86_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_86",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8479118347167969,
+  "candidate_tokens": 731,
+  "candidate_chars": 1114,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_87_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_87_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_87",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9118672013282776,
+  "candidate_tokens": 571,
+  "candidate_chars": 878,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_87_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_87_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_87",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8777775764465332,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1518,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_88_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_88_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_88",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.863237202167511,
+  "candidate_tokens": 570,
+  "candidate_chars": 841,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_88_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_88_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_88",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8416327834129333,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1478,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_89_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_89_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_89",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8566700220108032,
+  "candidate_tokens": 571,
+  "candidate_chars": 888,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_89_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_89_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_89",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9276261925697327,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1554,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_90_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_90_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_90",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9466757774353027,
+  "candidate_tokens": 571,
+  "candidate_chars": 840,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_90_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_90_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_90",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8168414235115051,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1498,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_91_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_91_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_91",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7847018837928772,
+  "candidate_tokens": 571,
+  "candidate_chars": 900,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_91_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_91_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_91",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8906790018081665,
+  "candidate_tokens": 731,
+  "candidate_chars": 1126,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_92_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_92_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_92",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8843817710876465,
+  "candidate_tokens": 571,
+  "candidate_chars": 894,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_92_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_92_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_92",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8356866240501404,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1568,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_93_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_93_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_93",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8513835072517395,
+  "candidate_tokens": 571,
+  "candidate_chars": 876,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_93_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_93_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_93",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8448998332023621,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1529,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_94_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_94_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_94",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7852631211280823,
+  "candidate_tokens": 571,
+  "candidate_chars": 865,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_94_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_94_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_94",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8281562924385071,
+  "candidate_tokens": 731,
+  "candidate_chars": 1142,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_95_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_95_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_95",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8499444723129272,
+  "candidate_tokens": 571,
+  "candidate_chars": 876,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_95_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_95_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_95",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7602790594100952,
+  "candidate_tokens": 731,
+  "candidate_chars": 1101,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_96_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_96_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_96",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8983774781227112,
+  "candidate_tokens": 571,
+  "candidate_chars": 894,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_96_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_96_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_96",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8552238345146179,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1539,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_97_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_97_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_97",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8953016400337219,
+  "candidate_tokens": 571,
+  "candidate_chars": 876,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_97_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_97_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_97",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.765501856803894,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1502,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_98_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_98_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_98",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7428039312362671,
+  "candidate_tokens": 571,
+  "candidate_chars": 832,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_98_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_98_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_98",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8552708029747009,
+  "candidate_tokens": 731,
+  "candidate_chars": 1057,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_99_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_99_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_99",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7429342865943909,
+  "candidate_tokens": 571,
+  "candidate_chars": 790,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_99_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_99_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_99",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.821639358997345,
+  "candidate_tokens": 731,
+  "candidate_chars": 1031,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_100_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_100_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_100",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8384488224983215,
+  "candidate_tokens": 571,
+  "candidate_chars": 825,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_100_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_100_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_100",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8052397966384888,
+  "candidate_tokens": 731,
+  "candidate_chars": 1057,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_101_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_101_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_101",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8966332077980042,
+  "candidate_tokens": 571,
+  "candidate_chars": 793,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_101_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_101_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_101",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7464742660522461,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1428,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_102_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_102_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_102",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9097267985343933,
+  "candidate_tokens": 571,
+  "candidate_chars": 823,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_102_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_102_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_102",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9412847757339478,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1445,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_103_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_103_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_103",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7901644706726074,
+  "candidate_tokens": 571,
+  "candidate_chars": 838,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_103_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_103_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_103",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9442272186279297,
+  "candidate_tokens": 731,
+  "candidate_chars": 1056,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_104_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_104_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_104",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.864698588848114,
+  "candidate_tokens": 571,
+  "candidate_chars": 823,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_104_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_104_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_104",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8738571405410767,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1480,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_105_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_105_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_105",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8372267484664917,
+  "candidate_tokens": 570,
+  "candidate_chars": 824,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_105_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_105_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_105",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8481884002685547,
+  "candidate_tokens": 731,
+  "candidate_chars": 1054,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_106_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_106_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_106",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9368311166763306,
+  "candidate_tokens": 571,
+  "candidate_chars": 827,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_106_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_106_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_106",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7468239665031433,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1482,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_107_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_107_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_107",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8580637574195862,
+  "candidate_tokens": 571,
+  "candidate_chars": 872,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_107_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_107_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_107",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9432217478752136,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1514,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_108_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_108_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_108",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7635916471481323,
+  "candidate_tokens": 570,
+  "candidate_chars": 891,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_108_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_108_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_108",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8052335381507874,
+  "candidate_tokens": 731,
+  "candidate_chars": 1133,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_109_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_109_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_109",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8477308750152588,
+  "candidate_tokens": 571,
+  "candidate_chars": 889,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_109_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_109_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_109",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8276604413986206,
+  "candidate_tokens": 731,
+  "candidate_chars": 1112,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_110_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_110_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_110",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8757661581039429,
+  "candidate_tokens": 571,
+  "candidate_chars": 855,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_110_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_110_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_110",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7839038372039795,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1487,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_111_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_111_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_111",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7272947430610657,
+  "candidate_tokens": 571,
+  "candidate_chars": 854,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_111_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_111_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_111",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8837430477142334,
+  "candidate_tokens": 731,
+  "candidate_chars": 1104,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_112_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_112_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_112",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8154038190841675,
+  "candidate_tokens": 571,
+  "candidate_chars": 839,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_112_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_112_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_112",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8218497633934021,
+  "candidate_tokens": 731,
+  "candidate_chars": 1103,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_113_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_113_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_113",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8727660179138184,
+  "candidate_tokens": 570,
+  "candidate_chars": 864,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_113_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_113_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_113",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8458298444747925,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1519,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_114_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_114_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_114",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7162637710571289,
+  "candidate_tokens": 571,
+  "candidate_chars": 857,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_114_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_114_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_114",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8906440734863281,
+  "candidate_tokens": 731,
+  "candidate_chars": 1136,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_115_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_115_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_115",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8723540902137756,
+  "candidate_tokens": 571,
+  "candidate_chars": 868,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_115_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_115_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_115",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8791391849517822,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1520,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_116_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_116_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_116",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7881053686141968,
+  "candidate_tokens": 570,
+  "candidate_chars": 858,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_116_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_116_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_116",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.899162769317627,
+  "candidate_tokens": 731,
+  "candidate_chars": 1094,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_117_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_117_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_117",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8675613403320312,
+  "candidate_tokens": 571,
+  "candidate_chars": 871,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_117_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_117_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_117",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.852067768573761,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1538,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_118_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_118_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_118",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.792324423789978,
+  "candidate_tokens": 571,
+  "candidate_chars": 882,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_118_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_118_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_118",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9300630688667297,
+  "candidate_tokens": 731,
+  "candidate_chars": 1087,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_119_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_119_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_119",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8249408006668091,
+  "candidate_tokens": 571,
+  "candidate_chars": 863,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_119_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_119_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_119",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8890443444252014,
+  "candidate_tokens": 731,
+  "candidate_chars": 1104,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_120_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_120_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_120",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8964154720306396,
+  "candidate_tokens": 571,
+  "candidate_chars": 850,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_120_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_120_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_120",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9134232401847839,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1578,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_121_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_121_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_121",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8375297784805298,
+  "candidate_tokens": 571,
+  "candidate_chars": 863,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_121_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_121_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_121",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8512295484542847,
+  "candidate_tokens": 731,
+  "candidate_chars": 1117,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_122_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_122_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_122",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.888458788394928,
+  "candidate_tokens": 571,
+  "candidate_chars": 871,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_122_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_122_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_122",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8129467368125916,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1558,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_123_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_123_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_123",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7695610523223877,
+  "candidate_tokens": 571,
+  "candidate_chars": 882,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_123_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_123_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_123",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.828381359577179,
+  "candidate_tokens": 729,
+  "candidate_chars": 1118,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_124_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_124_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_124",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.899507999420166,
+  "candidate_tokens": 571,
+  "candidate_chars": 883,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_124_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_124_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_124",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7653197050094604,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1550,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_125_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_125_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_125",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.787792444229126,
+  "candidate_tokens": 571,
+  "candidate_chars": 880,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_125_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_125_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_125",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7841941118240356,
+  "candidate_tokens": 731,
+  "candidate_chars": 1140,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_126_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_126_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_126",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7403895258903503,
+  "candidate_tokens": 571,
+  "candidate_chars": 859,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_126_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_126_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_126",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8578263521194458,
+  "candidate_tokens": 731,
+  "candidate_chars": 1098,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_127_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_127_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_127",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9031343460083008,
+  "candidate_tokens": 571,
+  "candidate_chars": 881,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_127_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_127_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_127",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8478025197982788,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1553,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_128_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_128_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_128",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8286130428314209,
+  "candidate_tokens": 571,
+  "candidate_chars": 863,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_128_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_128_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_128",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9308894872665405,
+  "candidate_tokens": 731,
+  "candidate_chars": 1123,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_129_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_129_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_129",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.972518801689148,
+  "candidate_tokens": 571,
+  "candidate_chars": 873,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_129_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_129_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_129",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9748837947845459,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1535,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_130_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_130_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_130",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.954550564289093,
+  "candidate_tokens": 571,
+  "candidate_chars": 876,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_130_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_130_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_130",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9742300510406494,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1539,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_131_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_131_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_131",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9089168906211853,
+  "candidate_tokens": 571,
+  "candidate_chars": 883,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_131_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_131_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_131",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9415000081062317,
+  "candidate_tokens": 1001,
+  "candidate_chars": 1548,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_132_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_132_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_132",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9062262177467346,
+  "candidate_tokens": 571,
+  "candidate_chars": 862,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_132_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_132_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_132",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.833404541015625,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1526,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_133_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_133_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_133",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9788575768470764,
+  "candidate_tokens": 571,
+  "candidate_chars": 879,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_133_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_133_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_133",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9820043444633484,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1542,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_134_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_134_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_134",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.6801115274429321,
+  "candidate_tokens": 571,
+  "candidate_chars": 853,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_134_child_1",
+  "right_chunk_id": "中金公司2025年中期报告_parent_134_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_134",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.7476177215576172,
+  "candidate_tokens": 731,
+  "candidate_chars": 1100,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_135_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_135_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_135",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9673259258270264,
+  "candidate_tokens": 571,
+  "candidate_chars": 869,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_135_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_135_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_135",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9777756929397583,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1536,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_136_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_136_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_136",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9620698094367981,
+  "candidate_tokens": 571,
+  "candidate_chars": 874,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_136_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_136_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_136",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9715685844421387,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1536,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_137_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_137_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_137",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9795294404029846,
+  "candidate_tokens": 571,
+  "candidate_chars": 875,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_137_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_137_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_137",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9819018244743347,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1544,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_138_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_138_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_138",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9527554512023926,
+  "candidate_tokens": 571,
+  "candidate_chars": 888,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_138_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_138_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_138",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8136508464813232,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1525,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_139_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_139_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_139",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.87602698802948,
+  "candidate_tokens": 571,
+  "candidate_chars": 879,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_139_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_139_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_139",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9266140460968018,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1546,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_140_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_140_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_140",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9708306193351746,
+  "candidate_tokens": 571,
+  "candidate_chars": 885,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_140_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_140_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_140",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9832541942596436,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1554,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_141_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_141_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_141",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9711368083953857,
+  "candidate_tokens": 571,
+  "candidate_chars": 875,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_141_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_141_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_141",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8717488050460815,
+  "candidate_tokens": 1002,
+  "candidate_chars": 1524,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_142_child_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_142_child_1",
+  "parent_id": "中金公司2025年中期报告_parent_142",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.9275116920471191,
+  "candidate_tokens": 571,
+  "candidate_chars": 1001,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": true,
+  "blocked_by_max_tokens": false
+}
+{
+  "left_chunk_id": "中金公司2025年中期报告_parent_142_merged_0",
+  "right_chunk_id": "中金公司2025年中期报告_parent_142_child_2",
+  "parent_id": "中金公司2025年中期报告_parent_142",
+  "document_name": "中金公司2025年中期报告",
+  "similarity": 0.8895307779312134,
+  "candidate_tokens": 975,
+  "candidate_chars": 1755,
+  "threshold": 0.85,
+  "max_merge_tokens": 600,
+  "merged": false,
+  "blocked_by_max_tokens": true
+}

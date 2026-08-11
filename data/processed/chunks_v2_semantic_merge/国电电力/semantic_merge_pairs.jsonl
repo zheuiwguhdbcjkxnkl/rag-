@@ -1,0 +1,60 @@
+{
+  "merged_chunk_id": "国电电力_parent_1_merged_0",
+  "source_ids": [
+    "国电电力_parent_1_child_0",
+    "国电电力_parent_1_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8507452607154846,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "国电电力_parent_2_merged_0",
+  "source_ids": [
+    "国电电力_parent_2_child_0",
+    "国电电力_parent_2_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8897603750228882,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "国电电力_parent_4_merged_0",
+  "source_ids": [
+    "国电电力_parent_4_child_0",
+    "国电电力_parent_4_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9023256897926331,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "国电电力_parent_5_merged_0",
+  "source_ids": [
+    "国电电力_parent_5_child_0",
+    "国电电力_parent_5_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8978636264801025,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "国电电力_parent_7_merged_0",
+  "source_ids": [
+    "国电电力_parent_7_child_0",
+    "国电电力_parent_7_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.9252234697341919,
+  "candidate_tokens": 571
+}
+{
+  "merged_chunk_id": "国电电力_parent_8_merged_0",
+  "source_ids": [
+    "国电电力_parent_8_child_0",
+    "国电电力_parent_8_child_1"
+  ],
+  "reason": "semantic_similarity",
+  "similarity": 0.8991025686264038,
+  "candidate_tokens": 571
+}

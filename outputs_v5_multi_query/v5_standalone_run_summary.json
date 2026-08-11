@@ -1,0 +1,8 @@
+{
+  "valid_metric_counts": {
+    "context_recall": 50,
+    "faithfulness": 50,
+    "answer_relevancy": 50,
+    "context_precision": 50
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "stage_0_v2_baseline": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.897,
+    "keyword_hit_rate_avg": 0.30333333333333334,
+    "keyword_hit_rate_median": 0.16666666666666666,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.5583333333333333
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.30303030303030304
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.7138888888888889,
+        "keyword_hit_rate_avg": 0.16203703703703703
+      }
+    }
+  },
+  "stage_1_semantic_candidate": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.901,
+    "keyword_hit_rate_avg": 0.31666666666666665,
+    "keyword_hit_rate_median": 0.20833333333333331,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.5583333333333333
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.3333333333333333
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.725,
+        "keyword_hit_rate_avg": 0.16203703703703703
+      }
+    }
+  },
+  "stage_2_bm25": {
+    "sample_count": 50,
+    "document_hit_rate": 0.9,
+    "document_coverage_avg": 0.805,
+    "keyword_hit_rate_avg": 0.41333333333333333,
+    "keyword_hit_rate_median": 0.45833333333333337,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 0.9,
+        "document_coverage_avg": 0.9,
+        "keyword_hit_rate_avg": 0.5833333333333334
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 0.8636363636363636,
+        "document_coverage_avg": 0.8636363636363636,
+        "keyword_hit_rate_avg": 0.4621212121212121
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 0.9444444444444444,
+        "document_coverage_avg": 0.6805555555555556,
+        "keyword_hit_rate_avg": 0.25925925925925924
+      }
+    }
+  },
+  "stage_3_hybrid_rrf": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.909,
+    "keyword_hit_rate_avg": 0.3983333333333333,
+    "keyword_hit_rate_median": 0.3333333333333333,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.5833333333333334
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.4166666666666667
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.7472222222222222,
+        "keyword_hit_rate_avg": 0.27314814814814814
+      }
+    }
+  },
+  "stage_4_hybrid_reranker": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.9053333333333333,
+    "keyword_hit_rate_avg": 0.385,
+    "keyword_hit_rate_median": 0.25,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.6333333333333333
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.3977272727272727
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.737037037037037,
+        "keyword_hit_rate_avg": 0.23148148148148148
+      }
+    }
+  },
+  "stage_5_reranker_mmr": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.9393333333333334,
+    "keyword_hit_rate_avg": 0.33166666666666667,
+    "keyword_hit_rate_median": 0.20833333333333331,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.5583333333333333
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.3446969696969697
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.8314814814814815,
+        "keyword_hit_rate_avg": 0.18981481481481483
+      }
+    }
+  },
+  "stage_6_context_expansion": {
+    "sample_count": 50,
+    "document_hit_rate": 1.0,
+    "document_coverage_avg": 0.9393333333333334,
+    "keyword_hit_rate_avg": 0.415,
+    "keyword_hit_rate_median": 0.375,
+    "by_difficulty": {
+      "easy": {
+        "count": 10,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.6
+      },
+      "medium": {
+        "count": 22,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 1.0,
+        "keyword_hit_rate_avg": 0.45454545454545453
+      },
+      "hard": {
+        "count": 18,
+        "document_hit_rate": 1.0,
+        "document_coverage_avg": 0.8314814814814815,
+        "keyword_hit_rate_avg": 0.2638888888888889
+      }
+    }
+  }
+}
